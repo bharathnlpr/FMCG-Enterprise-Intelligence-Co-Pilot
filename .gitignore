@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ADK & DeepEval runtime state
+.adk/
+.deepeval/
+
+# Generated mock databases (recreated via Databases/setup_mock_dbs.py)
+Databases/*.db
+Databases/*.duckdb
+Databases/*.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

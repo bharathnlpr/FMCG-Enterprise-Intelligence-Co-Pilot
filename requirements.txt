@@ -1,0 +1,6 @@
+google-adk[mcp]
+google-genai
+mcp
+duckdb
+deepeval
+python-dotenv
