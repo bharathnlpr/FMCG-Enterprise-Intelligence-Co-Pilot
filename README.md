@@ -56,7 +56,7 @@ The FMCG Enterprise Intelligence Co-Pilot/
 1. **Clone the repository**
    ```bash
    git clone https://github.com/bharathnlpr/FMCG-Enterprise-Intelligence-Co-Pilot.git
-cd FMCG-Enterprise-Intelligence-Co-Pilot
+   cd FMCG-Enterprise-Intelligence-Co-Pilot
    ```
 
 2. **Create and activate a virtual environment**
